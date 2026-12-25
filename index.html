@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FCI Assiut University Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="splash" align="center">
+    <h1>Welcome to FCI</h1>
+    <p>Opening the portal…</p>
+    <a href="#register">skip</a>
+  </div>
+
+  <div id="top">
+    <div id="header">
+      <h1><span class="hf hf-fci">FCI</span><span class="hf hf-eng">ENG</span><span class="hf hf-edu">EDU</span><span
+          class="hf hf-com">COM</span></h1>
+      <h2><span class="hf hf-fci">Faculty of Computers &amp; Information</span><span class="hf hf-eng">Faculty of
+          Engineering</span><span class="hf hf-edu">Faculty of Education</span><span class="hf hf-com">Faculty of
+          Commerce</span></h2>
+      <h3>Assiut University</h3>
+      <h4>Management System</h4>
+      <h5>Academic year 2026/2027</h5>
+      <h6>Portal v1.0</h6>
+    </div>
+
+    <ul class="navbar">
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#students">Students</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+
+  <span id="content">
+
+    <div class="deptbar">
+      <span class="dsel dsel-fci"><label for="dept-fci"><b>Specialization:</b></label>
+        <select id="dept-fci">
+          <option value="all">All specializations</option>
+          <optgroup label="Computer Science">
+            <option value="cs-se">Software Engineering</option>
+            <option value="cs-ai">Artificial Intelligence</option>
+          </optgroup>
+          <optgroup label="Information Systems">
+            <option value="is-ec">E-Commerce</option>
+            <option value="is-dm">Data Management</option>
+          </optgroup>
+          <optgroup label="Information Technology">
+            <option value="it-net">Networks &amp; Security</option>
+            <option value="it-cld">Cloud &amp; IoT</option>
+          </optgroup>
+          <optgroup label="Multimedia">
+            <option value="mm-ga">Graphics &amp; Animation</option>
+            <option value="mm-gd">Game Development</option>
+          </optgroup>
+        </select></span>
+      <span class="dsel dsel-eng"><label for="dept-eng"><b>Specialization:</b></label>
+        <select id="dept-eng">
+          <option value="all">All specializations</option>
+          <option value="eng-civ">Civil Engineering</option>
+          <option value="eng-mec">Mechanical Engineering</option>
+          <option value="eng-ele">Electrical Engineering</option>
+          <option value="eng-arc">Architecture</option>
+        </select></span>
+      <span class="dsel dsel-edu"><label for="dept-edu"><b>Specialization:</b></label>
+        <select id="dept-edu">
+          <option value="all">All specializations</option>
+          <option value="edu-pri">Primary Education</option>
+          <option value="edu-ec">Early Childhood</option>
+          <option value="edu-sp">Special Education</option>
+          <option value="edu-tech">Educational Technology</option>
+        </select></span>
+      <span class="dsel dsel-com"><label for="dept-com"><b>Specialization:</b></label>
+        <select id="dept-com">
+          <option value="all">All specializations</option>
+          <option value="com-acc">Accounting</option>
+          <option value="com-bus">Business Administration</option>
+          <option value="com-eco">Economics</option>
+          <option value="com-mkt">Marketing</option>
+        </select></span>
+    </div>
+
+
+    <div id="dashboard" class="view">
+      <h2>Dashboard</h2>
+      <p>Welcome back! Here is a quick look at the university today.</p>
+
+      <div class="info-bar success"><b>Success!</b> Spring registration is open.</div>
+      <div class="info-bar info"><b>Info!</b> New timetable published for all levels.</div>
+      <div class="info-bar warning"><b>Warning!</b> Fees deadline is in two weeks.</div>
+      <div class="info-bar danger"><b>Danger!</b> Library closes early on Thursday.</div>
+
+      <div class="images-container">
+        <div>
+          <h3><span class="hf hf-fci">10</span><span class="hf hf-eng">4</span><span class="hf hf-edu">4</span><span
+              class="hf hf-com">4</span></h3>
+          <p>Students</p>
+        </div>
+        <div>
+          <h3><span class="hf hf-fci">16</span><span class="hf hf-eng">8</span><span class="hf hf-edu">8</span><span
+              class="hf hf-com">8</span></h3>
+          <p>Courses</p>
+        </div>
+        <div>
+          <h3><span class="hf hf-fci">8</span><span class="hf hf-eng">4</span><span class="hf hf-edu">4</span><span
+              class="hf hf-com">4</span></h3>
+          <p>Specializations</p>
+        </div>
+        <div>
+          <h3><span class="hf hf-fci">3.35</span><span class="hf hf-eng">3.35</span><span
+              class="hf hf-edu">3.31</span><span class="hf hf-com">3.20</span></h3>
+          <p>Average GPA</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Announcements</h3>
+        <span class="news">
+          <p>Midterm exams start next month.</p>
+        </span>
+        <span class="news">
+          <p>Graduation projects discussion dates announced.</p>
+        </span>
+        <span class="news">
+          <p>Student activities fair this Saturday.</p>
+        </span>
+      </div>
+
+      <div id="titles">
+        <div class="info-card">
+          <h3>Library</h3><span class="row2"><b>Hours:</b> 8:00 AM – 4:00 PM</span><span class="row2"><b>Location:</b>
+            Main building, ground floor</span>
+        </div>
+        <div class="info-card">
+          <h3>Labs</h3><span class="row2"><b>Hours:</b> 9:00 AM – 5:00 PM</span><span class="row2"><b>Location:</b> Labs
+            building, 2nd floor</span>
+        </div>
+        <div class="info-card">
+          <h3>Cafeteria</h3><span class="row2"><b>Hours:</b> 8:00 AM – 6:00 PM</span><span class="row2"><b>Location:</b>
+            Student activities building</span>
+        </div>
+      </div>
+      <p class="totop"><a href="#dashboard">↑ back to top</a></p>
+    </div>
+
+
+    <div id="students" class="view">
+      <h2>Students</h2>
+      <p>Use the selector above to pick a specialization.</p>
+      <div class="tw">
+        <table class="stu">
+          <thead>
+            <tr>
+              <th colspan="5">Enrolled students</th>
+            </tr>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Specialization</th>
+              <th>Level</th>
+              <th>GPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="cs-se f-fci">
+              <td>1001</td>
+              <td>Ahmed Hassan</td>
+              <td>Software Engineering</td>
+              <td>3</td>
+              <td>3.40</td>
+            </tr>
+            <tr class="cs-ai f-fci">
+              <td>1002</td>
+              <td>Sara Ali</td>
+              <td>Artificial Intelligence</td>
+              <td>2</td>
+              <td>3.75</td>
+            </tr>
+            <tr class="is-dm f-fci">
+              <td>1003</td>
+              <td>Omar Khaled</td>
+              <td>Data Management</td>
+              <td>4</td>
+              <td>2.90</td>
+            </tr>
+            <tr class="it-net f-fci">
+              <td>1004</td>
+              <td>Mona Said</td>
+              <td>Networks &amp; Security</td>
+              <td>3</td>
+              <td>3.60</td>
+            </tr>
+            <tr class="is-ec f-fci">
+              <td>1005</td>
+              <td>Youssef Adel</td>
+              <td>E-Commerce</td>
+              <td>1</td>
+              <td>3.10</td>
+            </tr>
+            <tr class="mm-ga f-fci">
+              <td>1006</td>
+              <td>Nour Ibrahim</td>
+              <td>Graphics &amp; Animation</td>
+              <td>2</td>
+              <td>3.85</td>
+            </tr>
+            <tr class="cs-ai f-fci">
+              <td>1007</td>
+              <td>Hana Mostafa</td>
+              <td>Artificial Intelligence</td>
+              <td>4</td>
+              <td>3.25</td>
+            </tr>
+            <tr class="it-cld f-fci">
+              <td>1008</td>
+              <td>Karim Fathy</td>
+              <td>Cloud &amp; IoT</td>
+              <td>1</td>
+              <td>3.00</td>
+            </tr>
+            <tr class="mm-gd f-fci">
+              <td>1009</td>
+              <td>Laila Samir</td>
+              <td>Game Development</td>
+              <td>3</td>
+              <td>3.50</td>
+            </tr>
+            <tr class="it-cld f-fci">
+              <td>1010</td>
+              <td>Mahmoud Reda</td>
+              <td>Cloud &amp; IoT</td>
+              <td>4</td>
+              <td>3.15</td>
+            </tr>
+            <tr class="eng-civ f-eng">
+              <td>2001</td>
+              <td>Adel Nabil</td>
+              <td>Civil Engineering</td>
+              <td>3</td>
+              <td>3.20</td>
+            </tr>
+            <tr class="eng-mec f-eng">
+              <td>2002</td>
+              <td>Rana Tarek</td>
+              <td>Mechanical Engineering</td>
+              <td>2</td>
+              <td>3.55</td>
+            </tr>
+            <tr class="eng-ele f-eng">
+              <td>2003</td>
+              <td>Hossam Ezzat</td>
+              <td>Electrical Engineering</td>
+              <td>4</td>
+              <td>2.95</td>
+            </tr>
+            <tr class="eng-arc f-eng">
+              <td>2004</td>
+              <td>Dina Magdy</td>
+              <td>Architecture</td>
+              <td>1</td>
+              <td>3.70</td>
+            </tr>
+            <tr class="edu-pri f-edu">
+              <td>3001</td>
+              <td>Salma Wael</td>
+              <td>Primary Education</td>
+              <td>3</td>
+              <td>3.45</td>
+            </tr>
+            <tr class="edu-ec f-edu">
+              <td>3002</td>
+              <td>Tamer Zaki</td>
+              <td>Early Childhood</td>
+              <td>2</td>
+              <td>3.05</td>
+            </tr>
+            <tr class="edu-sp f-edu">
+              <td>3003</td>
+              <td>Mariam Sherif</td>
+              <td>Special Education</td>
+              <td>4</td>
+              <td>3.60</td>
+            </tr>
+            <tr class="edu-tech f-edu">
+              <td>3004</td>
+              <td>Ziad Anwar</td>
+              <td>Educational Technology</td>
+              <td>1</td>
+              <td>3.15</td>
+            </tr>
+            <tr class="com-acc f-com">
+              <td>4001</td>
+              <td>Heba Salah</td>
+              <td>Accounting</td>
+              <td>3</td>
+              <td>3.30</td>
+            </tr>
+            <tr class="com-bus f-com">
+              <td>4002</td>
+              <td>Khaled Naguib</td>
+              <td>Business Administration</td>
+              <td>2</td>
+              <td>2.85</td>
+            </tr>
+            <tr class="com-eco f-com">
+              <td>4003</td>
+              <td>Yasmin Hatem</td>
+              <td>Economics</td>
+              <td>4</td>
+              <td>3.65</td>
+            </tr>
+            <tr class="com-mkt f-com">
+              <td>4004</td>
+              <td>Ali Gamal</td>
+              <td>Marketing</td>
+              <td>1</td>
+              <td>3.00</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="4">Average GPA (faculty)</th>
+              <td><b><span class="hf hf-fci">3.35</span><span class="hf hf-eng">3.35</span><span
+                    class="hf hf-edu">3.31</span><span class="hf hf-com">3.20</span></b></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="totop"><a href="#students">↑ back to top</a></p>
+    </div>
+
+
+    <div id="courses" class="view">
+      <h2>Courses &amp; fees</h2>
+      <p>Every specialization has its own courses.</p>
+      <div class="tw">
+        <table class="crs">
+          <thead>
+            <tr>
+              <th>Specialization</th>
+              <th>Code</th>
+              <th>Course</th>
+              <th>Level</th>
+              <th>Hours</th>
+            </tr>
+          </thead>
+          <tbody class="cs-se f-fci">
+            <tr>
+              <td rowspan="2">Software Engineering</td>
+              <td>CS201</td>
+              <td>Data Structures</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>CS301</td>
+              <td>Software Testing</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="cs-ai f-fci">
+            <tr>
+              <td rowspan="2">Artificial Intelligence</td>
+              <td>CS220</td>
+              <td>Machine Learning</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>CS320</td>
+              <td>Neural Networks</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="is-ec f-fci">
+            <tr>
+              <td rowspan="2">E-Commerce</td>
+              <td>IS210</td>
+              <td>Web Application Development</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>IS310</td>
+              <td>Online Payment Systems</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="is-dm f-fci">
+            <tr>
+              <td rowspan="2">Data Management</td>
+              <td>IS220</td>
+              <td>Databases</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>IS320</td>
+              <td>Data Warehousing</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="it-net f-fci">
+            <tr>
+              <td rowspan="2">Networks &amp; Security</td>
+              <td>IT210</td>
+              <td>Computer Networks</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>IT310</td>
+              <td>Network Security</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="it-cld f-fci">
+            <tr>
+              <td rowspan="2">Cloud &amp; IoT</td>
+              <td>IT220</td>
+              <td>Cloud Computing</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>IT320</td>
+              <td>Internet of Things</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="mm-ga f-fci">
+            <tr>
+              <td rowspan="2">Graphics &amp; Animation</td>
+              <td>MM210</td>
+              <td>Computer Graphics</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>MM310</td>
+              <td>Animation &amp; 3D</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="mm-gd f-fci">
+            <tr>
+              <td rowspan="2">Game Development</td>
+              <td>MM220</td>
+              <td>Game Design</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>MM320</td>
+              <td>Game Engines</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="eng-civ f-eng">
+            <tr>
+              <td rowspan="2">Civil Engineering</td>
+              <td>CIV201</td>
+              <td>Structural Analysis</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>CIV301</td>
+              <td>Soil Mechanics</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="eng-mec f-eng">
+            <tr>
+              <td rowspan="2">Mechanical Engineering</td>
+              <td>MEC201</td>
+              <td>Thermodynamics</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>MEC301</td>
+              <td>Fluid Mechanics</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="eng-ele f-eng">
+            <tr>
+              <td rowspan="2">Electrical Engineering</td>
+              <td>ELE201</td>
+              <td>Circuit Analysis</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>ELE301</td>
+              <td>Power Systems</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="eng-arc f-eng">
+            <tr>
+              <td rowspan="2">Architecture</td>
+              <td>ARC201</td>
+              <td>Architectural Design</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>ARC301</td>
+              <td>Building Technology</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="edu-pri f-edu">
+            <tr>
+              <td rowspan="2">Primary Education</td>
+              <td>PRI201</td>
+              <td>Teaching Methods</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>PRI301</td>
+              <td>Child Psychology</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="edu-ec f-edu">
+            <tr>
+              <td rowspan="2">Early Childhood</td>
+              <td>ECE201</td>
+              <td>Early Learning</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>ECE301</td>
+              <td>Play-Based Learning</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="edu-sp f-edu">
+            <tr>
+              <td rowspan="2">Special Education</td>
+              <td>SPE201</td>
+              <td>Inclusive Education</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>SPE301</td>
+              <td>Learning Difficulties</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="edu-tech f-edu">
+            <tr>
+              <td rowspan="2">Educational Technology</td>
+              <td>EDT201</td>
+              <td>Instructional Design</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>EDT301</td>
+              <td>E-Learning</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="com-acc f-com">
+            <tr>
+              <td rowspan="2">Accounting</td>
+              <td>ACC201</td>
+              <td>Financial Accounting</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>ACC301</td>
+              <td>Cost Accounting</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="com-bus f-com">
+            <tr>
+              <td rowspan="2">Business Administration</td>
+              <td>BUS201</td>
+              <td>Management Principles</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>BUS301</td>
+              <td>Organizational Behavior</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="com-eco f-com">
+            <tr>
+              <td rowspan="2">Economics</td>
+              <td>ECO201</td>
+              <td>Microeconomics</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>ECO301</td>
+              <td>Macroeconomics</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tbody class="com-mkt f-com">
+            <tr>
+              <td rowspan="2">Marketing</td>
+              <td>MKT201</td>
+              <td>Marketing Principles</td>
+              <td>2</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>MKT301</td>
+              <td>Consumer Behavior</td>
+              <td>3</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="4">Total credit hours (faculty)</th>
+              <td><b><span class="hf hf-fci">48</span><span class="hf hf-eng">24</span><span
+                    class="hf hf-edu">24</span><span class="hf hf-com">24</span></b></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="tw">
+        <table class="orange">
+          <thead>
+            <tr>
+              <th colspan="3">Fees per semester (EGP)</th>
+            </tr>
+          </thead>
+          <tbody style="height:90px">
+            <tr>
+              <td style="width:50%">Tuition: 12000</td>
+              <td style="width:25%">Labs: 1500</td>
+              <td style="width:25%">Activities: 500</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="3">Total: 14000</th>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="totop"><a href="#courses">↑ back to top</a></p>
+    </div>
+
+
+    <div id="schedule" class="view">
+      <h2>Weekly timetable</h2>
+      <p>Use the selector above to see one specialization.</p>
+      <div class="tw">
+        <table class="tt cs-se f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Software Engineering sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Data Structures</td>
+              <td>Math</td>
+              <td rowspan="2">Software Testing</td>
+              <td>Math</td>
+              <td>Data Structures lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Software Testing lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt cs-ai f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Artificial Intelligence sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Machine Learning</td>
+              <td>Math</td>
+              <td rowspan="2">Neural Networks</td>
+              <td>Math</td>
+              <td>Machine Learning lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Neural Networks lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt is-ec f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">E-Commerce sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Web Application Development</td>
+              <td>Math</td>
+              <td rowspan="2">Online Payment Systems</td>
+              <td>Math</td>
+              <td>Web Application Development lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Online Payment Systems lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt is-dm f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Data Management sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Databases</td>
+              <td>Math</td>
+              <td rowspan="2">Data Warehousing</td>
+              <td>Math</td>
+              <td>Databases lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Data Warehousing lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt it-net f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Networks &amp; Security sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Computer Networks</td>
+              <td>Math</td>
+              <td rowspan="2">Network Security</td>
+              <td>Math</td>
+              <td>Computer Networks lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Network Security lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt it-cld f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Cloud &amp; IoT sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Cloud Computing</td>
+              <td>Math</td>
+              <td rowspan="2">Internet of Things</td>
+              <td>Math</td>
+              <td>Cloud Computing lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Internet of Things lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt mm-ga f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Graphics &amp; Animation sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Computer Graphics</td>
+              <td>Math</td>
+              <td rowspan="2">Animation &amp; 3D</td>
+              <td>Math</td>
+              <td>Computer Graphics lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Animation &amp; 3D lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt mm-gd f-fci">
+          <thead>
+            <tr>
+              <th colspan="6">Game Development sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Game Design</td>
+              <td>Math</td>
+              <td rowspan="2">Game Engines</td>
+              <td>Math</td>
+              <td>Game Design lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Game Engines lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt eng-civ f-eng">
+          <thead>
+            <tr>
+              <th colspan="6">Civil Engineering sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Structural Analysis</td>
+              <td>Math</td>
+              <td rowspan="2">Soil Mechanics</td>
+              <td>Math</td>
+              <td>Structural Analysis lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Soil Mechanics lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt eng-mec f-eng">
+          <thead>
+            <tr>
+              <th colspan="6">Mechanical Engineering sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Thermodynamics</td>
+              <td>Math</td>
+              <td rowspan="2">Fluid Mechanics</td>
+              <td>Math</td>
+              <td>Thermodynamics lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Fluid Mechanics lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt eng-ele f-eng">
+          <thead>
+            <tr>
+              <th colspan="6">Electrical Engineering sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Circuit Analysis</td>
+              <td>Math</td>
+              <td rowspan="2">Power Systems</td>
+              <td>Math</td>
+              <td>Circuit Analysis lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Power Systems lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt eng-arc f-eng">
+          <thead>
+            <tr>
+              <th colspan="6">Architecture sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Architectural Design</td>
+              <td>Math</td>
+              <td rowspan="2">Building Technology</td>
+              <td>Math</td>
+              <td>Architectural Design lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Building Technology lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt edu-pri f-edu">
+          <thead>
+            <tr>
+              <th colspan="6">Primary Education sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Teaching Methods</td>
+              <td>Math</td>
+              <td rowspan="2">Child Psychology</td>
+              <td>Math</td>
+              <td>Teaching Methods lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Child Psychology lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt edu-ec f-edu">
+          <thead>
+            <tr>
+              <th colspan="6">Early Childhood sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Early Learning</td>
+              <td>Math</td>
+              <td rowspan="2">Play-Based Learning</td>
+              <td>Math</td>
+              <td>Early Learning lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Play-Based Learning lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt edu-sp f-edu">
+          <thead>
+            <tr>
+              <th colspan="6">Special Education sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Inclusive Education</td>
+              <td>Math</td>
+              <td rowspan="2">Learning Difficulties</td>
+              <td>Math</td>
+              <td>Inclusive Education lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Learning Difficulties lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt edu-tech f-edu">
+          <thead>
+            <tr>
+              <th colspan="6">Educational Technology sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Instructional Design</td>
+              <td>Math</td>
+              <td rowspan="2">E-Learning</td>
+              <td>Math</td>
+              <td>Instructional Design lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>E-Learning lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt com-acc f-com">
+          <thead>
+            <tr>
+              <th colspan="6">Accounting sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Financial Accounting</td>
+              <td>Math</td>
+              <td rowspan="2">Cost Accounting</td>
+              <td>Math</td>
+              <td>Financial Accounting lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Cost Accounting lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt com-bus f-com">
+          <thead>
+            <tr>
+              <th colspan="6">Business Administration sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Management Principles</td>
+              <td>Math</td>
+              <td rowspan="2">Organizational Behavior</td>
+              <td>Math</td>
+              <td>Management Principles lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Organizational Behavior lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt com-eco f-com">
+          <thead>
+            <tr>
+              <th colspan="6">Economics sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Microeconomics</td>
+              <td>Math</td>
+              <td rowspan="2">Macroeconomics</td>
+              <td>Math</td>
+              <td>Microeconomics lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Macroeconomics lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+        <table class="tt com-mkt f-com">
+          <thead>
+            <tr>
+              <th colspan="6">Marketing sample week</th>
+            </tr>
+            <tr>
+              <th>Time</th>
+              <th>Sun</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 11</td>
+              <td rowspan="2">Marketing Principles</td>
+              <td>Math</td>
+              <td rowspan="2">Consumer Behavior</td>
+              <td>Math</td>
+              <td>Marketing Principles lab</td>
+            </tr>
+            <tr>
+              <td>11 1</td>
+              <td>English</td>
+              <td>English</td>
+              <td>Consumer Behavior lab</td>
+            </tr>
+            <tr>
+              <td>1 3</td>
+              <td colspan="5">Graduation project meeting</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="6">Times are subject to change</th>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="totop"><a href="#schedule">↑ back to top</a></p>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="register" class="view">
+      <h2>Create your account</h2>
+      <div class="lockmsg info-bar warning"><b>Please register first.</b> Complete the form below to unlock the system.
+      </div>
+      <p>Fill in your details to enter the system.</p>
+      <p class="hint">fill every * field first: names, email, password (8+ characters), faculty and tick the terms</p>
+      <form action="#registered" method="get">
+        <input type="hidden" id="user_id" name="user_id" value="1001">
+        <div class="row"><label for="first_name" accesskey="f">First name:</label>
+          <input type="text" id="first_name" name="first_name" required minlength="3" maxlength="20" tabindex="1"><span
+            class="st"></span>
+        </div>
+        <div class="row"><label for="last_name" accesskey="l">Last name:</label>
+          <input type="text" id="last_name" name="last_name" required minlength="3" maxlength="20" tabindex="2"><span
+            class="st"></span>
+        </div>
+        <div class="row"><label for="email" accesskey="e">Email:</label>
+          <input type="email" id="email" name="email" required tabindex="3"><span class="st"></span>
+        </div>
+        <div class="row"><label for="password" accesskey="p">Password:</label>
+          <input type="password" id="password" name="password" required minlength="8" tabindex="4"><span
+            class="st"></span>
+        </div>
+        <div class="row"><label for="birth_date" accesskey="b">Birth date:</label>
+          <input type="date" id="birth_date" name="birth_date" tabindex="5">
+        </div>
+        <div class="row"><label for="user_picture" accesskey="u">Picture:</label>
+          <input type="file" id="user_picture" name="user_picture" accept="image/*" tabindex="6">
+        </div>
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="male" name="gender" value="male" tabindex="7"><label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female" tabindex="8"><label for="female">Female</label>
+        </fieldset>
+        <div class="row"><label for="faculty">Faculty:</label>
+          <select id="faculty" name="faculty" required tabindex="9">
+            <option value="" selected> Choose faculty </option>
+            <option value="fci">Faculty of Computers &amp; Information</option>
+            <option value="eng">Faculty of Engineering</option>
+            <option value="edu">Faculty of Education</option>
+            <option value="com">Faculty of Commerce</option>
+          </select><span class="st"></span>
+        </div>
+        <fieldset>
+          <legend>Interests</legend>
+          <input type="checkbox" id="programming" name="interests" value="programming" tabindex="10"><label
+            for="programming">Programming</label>
+          <input type="checkbox" id="reading" name="interests" value="reading" tabindex="11"><label
+            for="reading">Reading</label>
+          <input type="checkbox" id="swimming" name="interests" value="swimming" tabindex="12"><label
+            for="swimming">Swimming</label>
+        </fieldset>
+        <div class="row"><label for="about_you">About you:</label><br>
+          <textarea id="about_you" name="about" rows="4" cols="50" maxlength="200" tabindex="13"></textarea>
+        </div>
+        <div class="row"><input type="checkbox" id="terms" name="terms" required tabindex="14">
+          <label for="terms"><a href="#conditions">I agree to terms and conditions</a></label><span class="st"></span>
+        </div>
+        <br>
+        <input type="reset" value="Reset">
+      </form>
+      <div class="ok info-bar success"><b>Success!</b> All required fields are filled, you can continue.</div>
+      <p class="gobox"><span class="btn off">Submit</span> <a class="btn on" href="#registered">Submit</a></p>
+      <p class="totop"><a href="#register">↑ back to top</a></p>
+    </div>
+
+    <!-- REGISTERED -->
+    <div id="registered" class="view">
+      <h2>Account created!</h2>
+      <div class="info-bar success"><b>Success!</b> Your registration has been submitted successfully.</div>
+      <p>Your faculty is set. You can enter the system now.</p>
+      <a class="btn go" href="#dashboard">Enter the system</a>
+      <p class="totop"><a href="#registered">↑ back to top</a></p>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="about" class="view">
+      <h2>About the system</h2>
+      <p>A simple academic portal for Assiut University that keeps students, courses, fees and weekly timetables in one
+        place.</p>
+
+      <div class="box">
+        <h4>Overview</h4>
+        <p>The FCI Management System was built to make everyday academic information easy to find. Instead of searching
+          through separate lists and printed schedules, a student or staff member picks a faculty once and then sees
+          only what is relevant to it: the enrolled students, the courses with their credit hours and fees, and the
+          weekly timetable for each specialization.</p>
+        <p>The portal is designed for the Faculty of Computers &amp; Information (FCI) and its four departments:
+          Computer Science, Information Systems, Information Technology and Multimedia. It also supports the Faculties
+          of Engineering, Education and Commerce, so the same pages can be used across the university.</p>
+      </div>
+
+      <div class="box">
+        <h4>What you can do</h4>
+        <ol type="1">
+          <li><b>Dashboard</b>
+            <ul>
+              <li>See the latest announcements and notices (registration, timetable, fees, library)</li>
+              <li>View quick statistics: number of students, courses, specializations and the average GPA</li>
+              <li>Check opening hours and locations of the library, labs and cafeteria</li>
+            </ul>
+          </li>
+          <li><b>Students</b>
+            <ul>
+              <li>Browse the list of enrolled students with their level and specialization</li>
+              <li>Filter by specialization using the selector at the top</li>
+              <li>See each student's GPA and the average GPA of the faculty</li>
+            </ul>
+          </li>
+          <li><b>Courses</b>
+            <ul>
+              <li>Explore the courses of every specialization</li>
+              <li>Check credit hours per course and the total for the faculty</li>
+              <li>See the semester fees</li>
+            </ul>
+          </li>
+          <li><b>Schedule</b>
+            <ul>
+              <li>Open the weekly timetable of any specialization</li>
+              <li>Note that times are subject to change, so check back regularly</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="box">
+        <h4>Faculties and specializations</h4>
+        <div class="faculties">
+          <div class="info-card">
+            <h3>Computers &amp; Information</h3><span class="row2">Computer Science: Software Engineering, Artificial
+              Intelligence</span><span class="row2">Information Systems: E-Commerce, Data Management</span><span
+              class="row2">Information Technology: Networks &amp; Security, Cloud &amp; IoT</span><span
+              class="row2">Multimedia: Graphics &amp; Animation, Game Development</span>
+          </div>
+          <div class="info-card">
+            <h3>Engineering</h3><span class="row2">Civil Engineering</span><span class="row2">Mechanical
+              Engineering</span><span class="row2">Electrical Engineering</span><span class="row2">Architecture</span>
+          </div>
+          <div class="info-card">
+            <h3>Education</h3><span class="row2">Primary Education</span><span class="row2">Early Childhood</span><span
+              class="row2">Special Education</span><span class="row2">Educational Technology</span>
+          </div>
+          <div class="info-card">
+            <h3>Commerce</h3><span class="row2">Accounting</span><span class="row2">Business Administration</span><span
+              class="row2">Economics</span><span class="row2">Marketing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>Get in touch</h4>
+        <div class="contact-info">
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=complaints@aun.edu.eg" target="_blank"
+            rel="noopener noreferrer" title="Email the university"><img src="./OIP(3).webp" alt="Email the university"
+              width="120" height="120"></a>
+          <a href="https://aun.edu.eg/main" target="_blank" rel="noopener noreferrer"
+            title="Assiut University website"><img src="./OIP (2).webp" alt="Assiut University website" width="120"
+              height="120"></a>
+          <a href="https://eg.linkedin.com/company/assiut-university-2" target="_blank" rel="noopener noreferrer"
+            title="LinkedIn"><img src="./OIP.webp" alt="LinkedIn" width="120" height="120"></a>
+          <a href="https://www.facebook.com/Assuitaun" target="_blank" rel="noopener noreferrer" title="Facebook"><img
+              src="./OIP (1).webp" alt="Facebook" width="120" height="120"></a>
+        </div>
+      </div>
+      <p class="totop"><a href="#about">↑ back to top</a></p>
+    </div>
+
+    <!-- TERMS -->
+    <div id="conditions" class="view">
+      <h2>Terms and conditions</h2>
+      <p>Please read before creating your account.</p>
+      <div class="box">
+        <ol type="1">
+          <li>Use your real name and university email.</li>
+          <li>Keep your password private and at least 8 characters long.</li>
+          <li>The information shown in the system is for academic use only.</li>
+          <li>Timetables and fees may change, so check the announcements regularly.</li>
+        </ol>
+      </div>
+      <a class="btn go" href="#register">Back to registration</a>
+    </div>
+
+  </span>
+
+</body>
+
+</html>
